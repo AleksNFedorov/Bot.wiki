@@ -17,6 +17,8 @@ In a broad context app might be used as a scheduler for any kind of tasks
 (clickable)
 <img src="https://raw.githubusercontent.com/AleksNFedorov/Bot/docs/docs/img/use_case_diagramm.png" width="370" />
 
+![use case](https://raw.githubusercontent.com/AleksNFedorov/Bot/docs/docs/img/use_case_diagramm.png)
+
 ## Features 
 
 * Set of predefined checks: Ping, HTTP, Trace
