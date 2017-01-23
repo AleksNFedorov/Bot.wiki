@@ -28,3 +28,12 @@ In a broad context app might be used as a scheduler for any kind of tasks
 
 ![component diagramm](https://raw.githubusercontent.com/AleksNFedorov/Bot/docs/docs/img/component_diagramm.png)
 
+Where 
+
+* Core (worker)
+ * Config loader - loads task config from config file
+ * Command line processor - process user commands coming from console
+ * Task manager - runs tasks, processes user commands from CLI and publishes results to Result processor 
+* Check task executor - executes specific task, identified with `executor id` in task config. Particular executor called by Task manager
+* Check task result processor - process task execution results, called by task manager on task execution completion.
+
