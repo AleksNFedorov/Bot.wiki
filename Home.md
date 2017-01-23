@@ -58,6 +58,8 @@ This helps extend app with custom checks without changes in core module and/or u
 
 ![component diagram](https://raw.githubusercontent.com/AleksNFedorov/Bot/docs/docs/img/class_diagramm.png)
 
+[Java Doc]
+
 ## Used libraries/projects/modules
 
 ### Run
