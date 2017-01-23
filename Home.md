@@ -26,5 +26,5 @@ In a broad context app might be used as a scheduler for any kind of tasks
 
 ### Component diagramm
 
-![component diagramm](https://raw.githubusercontent.com/AleksNFedorov/Bot/docs/docs/img/component_diagramm.png.png)
+![component diagramm](https://raw.githubusercontent.com/AleksNFedorov/Bot/docs/docs/img/component_diagramm.png)
 
