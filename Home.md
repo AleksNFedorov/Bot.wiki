@@ -32,8 +32,8 @@ Where
 
 * Core (worker)
  * __Config loader__ - loads task config from config file
- * Command line processor - process user commands coming from console
- * Task manager - runs tasks, processes user commands from CLI and publishes results to Result processor 
-* Check task executor - executes specific task, identified with `executor id` in task config. Particular executor called by Task manager
-* Check task result processor - process task execution results, called by task manager on task execution completion.
+ * __Command line processor__ - process user commands coming from console
+ * __Task manager__ - runs tasks, processes user commands from CLI and publishes results to Result processor 
+* __Check task executor__ - executes specific task, identified with `executor id` in task config. Particular executor called by Task manager
+* __Check task result processor__ - process task execution results, called by task manager on task execution completion.
 
