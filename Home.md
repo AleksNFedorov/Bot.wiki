@@ -74,7 +74,7 @@ This helps extend app with custom checks without changes in core module and/or u
 5. [Commons CLI](https://commons.apache.org/proper/commons-cli/) - working with command line
 6. [FreeBuilder](http://freebuilder.inferred.org/) - Easy way to create immutable
 7. [Oval](http://oval.sourceforge.net/) - Java validation library
-8. [Java extension](https://docs.oracle.com/javase/tutorial/ext/index.html)
+8. [Java extension](https://docs.oracle.com/javase/tutorial/ext/index.html) Java way to modularize application
 
 
 ### Test
