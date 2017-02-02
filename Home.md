@@ -1,16 +1,16 @@
 # Bot
 
-Bot is a small application to help keep an eye over network resources using variety predefined checks and same time be extensible for custom needs. 
+Bot is a small application that helps keep on network resources using a variety of predefined checks and to be extensible for custom needs. 
 
-In a broad context app might be used as a scheduler for any kind of tasks
+In a broad context the app might be used as a scheduler for any kind of task.
 
 ## Project goals
-1. Provide easy way to check network resource availability with different checks
+1. Provide an easy way to check network resource availability with different checks
   * Ping
   * Http
   * Trace
 2. Make it runnable on major OS: Windows, Mac OS, *nix
-3. Easy customizable and manageable
+3. Easily customizable and manageable
 
 ## Features 
 
@@ -32,10 +32,10 @@ Where
 
 * Core (worker)
  * __Config loader__ - loads task config from config file
- * __Command line processor__ - process user commands coming from console
- * __Task manager__ - runs tasks, processes user commands from CLI and publishes results to Result processor 
-* __Check task executor__ - executes specific task, identified with `executor id` in task config. Particular executor called by Task manager
-* __Check task result processor__ - process task execution results, called by task manager on task execution completion.
+ * __Command line processor__ - processes user commands coming from console
+ * __Task manager__ - runs tasks, processes user commands from CLI, publishes results to Result processor 
+* __Check task executor__ - executes task, marked with `executor id` in task config. Particular executor called by Task manager
+* __Check task result processor__ - processes task execution results, called by task manager on task execution completion.
 
 
 ## Deployment diagram
@@ -44,14 +44,14 @@ Where
 
 Where
 
-* __Yellow block__ - artifact with particular check(s) implementation
-* __Green block__ - artifact with result processor(s) implementations
+* __Yellow block__ - artifact with implementation of particular check(s)
+* __Green block__ - artifact with implementation of result processor(s)
 * __Blue block__ - core component with running logic
 
 ### Important
-Core component __is not__ compile time aware about available checks(Check task executor). Resolution happens during runtime using [Java extension mechanism](https://docs.oracle.com/javase/tutorial/ext/index.html)
+Core component __is not__ compile-time aware of available checks(Check task executor). Resolution happens during runtime via [Java extension mechanism](https://docs.oracle.com/javase/tutorial/ext/index.html)
 
-This helps extend app with custom checks without changes in core module and/or using special configs. Just add new module jar into classpath.
+This helps extend the app with custom checks without changes to core module and/or using special configs. Just add new module jar into classpath.
 
 
 ## Class diagram
